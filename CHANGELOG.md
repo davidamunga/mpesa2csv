@@ -1,5 +1,11 @@
 # mpesa2csv
 
+## 1.2.1
+
+### Patch Changes
+
+- [#82](https://github.com/davidamunga/mpesa2csv/pull/82) [`9724f90`](https://github.com/davidamunga/mpesa2csv/commit/9724f907eaa1e79e00250bd1b431cdfaa9d8d1e6) Thanks [@davidamunga](https://github.com/davidamunga)! - Fix blank window on some Linux setups by disabling WebKitGTK's DMA-BUF renderer, and register the OS plugin so platform detection works.
+
 ## 1.2.0
 
 ### Minor Changes
